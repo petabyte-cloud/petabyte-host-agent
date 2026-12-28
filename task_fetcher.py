@@ -5376,7 +5376,8 @@ def _pb_vm_scan():
             except Exception:
                 continue  # docker hiccup — try again next sweep
             if r.returncode != 0:
-                if "No such" not in (r.stderr or ""):
+                # Docker 29 lowercased this. Not a bare "no such": a dead daemon says "no such file".
+                if not re.search(r"no such (object|container)", r.stderr or "", re.I):
                     continue                        # daemon down (host shutting down), not gone
                 status, code = "gone", 1            # container was removed entirely
             else:
