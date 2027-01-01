@@ -8,7 +8,7 @@ The agent payload comes from the verified, signed bundle served at
 `https://petabyte.market/agent.tar.gz`. This README, the license and the verification public
 key are mirror metadata; they may be added or updated separately from that bundle.
 
-- **Release:** `b3437a9e1171bd53304609157fed4f16e67160fb`
+- **Release:** `1f859545f0572e0de448f74213f109f5fdf61d7f`
 - **Bundle SHA-256:** `ccd766ab7a2562b64b85c58235789ddbf60e6e03b96b99be16b555deb8833ca9`
 
 Hosts never install or update from this repository. The installer pins our release public key
